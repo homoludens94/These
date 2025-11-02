@@ -1,0 +1,18 @@
+Family/Family	aus	indica	rufipogon	temperate japonica	tropical japonica	aromatica japonica
+6
+#matrice score
+aus	2	0	0	1	1	1
+indica	0	35	1	0	0	0
+rufipogon	0	1	16	4	5	9
+temperate japonica	1	0	4	5	5	4
+tropical japonica	1	0	5	5	6	5
+aromatica japonica	1	0	9	4	5	28
+
+
+#matrice distance
+aus	0	35	35	34	34	34
+indica	35	0	34	35	35	35
+rufipogon	35	34	0	31	30	26
+temperate japonica	34	35	31	0	30	31
+tropical japonica	34	35	30	30	0	30
+aromatica japonica	34	35	26	31	30	0
